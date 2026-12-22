@@ -3,216 +3,73 @@
 <head>
 <meta charset="utf-8">
 <title>Christian Jensen V</title>
-<meta name="claude:search" content="Personal portfolio site for Christian Jensen V, a news cameraman and computer scientist on Kauaʻi. A portrait made of live code characters turns back into the photo under a moving lens. Visitors scroll through full-screen photos, try a tool that turns one announcement into four formats, see software projects and read the resume. Black, white and red. Also known as a personal website, portfolio or online resume.">
+<meta name="claude:search" content="Professional resume website for Christian Jensen V, a media professional and computer scientist on Kauaʻi. Visitors read his experience, see selected media and software work, download a PDF resume and get in touch. Clean white page with one portrait photo and deep blue accents. Also known as a personal site, portfolio or online resume.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="News cameraman and computer scientist on Kauaʻi. I shoot the story, then build what carries it.">
+<meta name="description" content="Media professional and computer scientist on Kauaʻi. News, video, social media, websites and automation.">
 <meta property="og:title" content="Christian Jensen V">
-<meta property="og:description" content="News cameraman and computer scientist on Kauaʻi.">
+<meta property="og:description" content="Media professional and computer scientist on Kauaʻi">
 <meta property="og:image" content="https://christianjensenv.github.io/images/site/share.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light;--k:#080808;--w:#fff;--r:#e3211c;--g:#5c5c5c;--l:#dcdcdc}
+:root{color-scheme:light;--ink:#16202a;--soft:#52606d;--line:#dbe1e6;--blue:#0b4f7a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--w);color:var(--k);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,dl,dd,figure{margin:0}
-h1,h2{font-stretch:125%;font-weight:800;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(32px,4.6vw,56px)}h3{font-size:22px;line-height:1.2;font-weight:750;font-stretch:110%}
-a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}a:hover{text-decoration-color:var(--r)}
-:focus-visible{outline:3px solid var(--r);outline-offset:4px}img{display:block;max-width:100%}
-.band{padding:clamp(56px,8vw,116px) max(5vw,18px)}.in{max-width:1240px;margin:auto}.lead{font-size:clamp(18px,1.7vw,21px);max-width:58ch;margin-top:20px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-@media print{#gl,.scene,#tool,#work,.facts{display:none!important}.band{padding:14px 0!important}body{font-size:11pt}}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Public Sans",Arial,sans-serif}
+h1,h2,h3,p,ul{margin:0}img{display:block;max-width:100%}a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.in{max-width:1080px;margin:auto;padding-inline:max(24px,env(safe-area-inset-left))}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;min-height:68px}
+header a{color:var(--ink);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}header a:hover{color:var(--blue)}
+header .name{font-weight:700;white-space:nowrap}nav{display:flex;gap:28px}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.top img{width:100%;aspect-ratio:9/10;object-fit:cover;border-radius:6px}
+h1{font-size:clamp(38px,5.2vw,58px);line-height:1.08;letter-spacing:-.025em;font-weight:700}
+.role{font-size:clamp(19px,2vw,23px);font-weight:600;color:var(--blue);margin-top:12px}.top .sum{margin-top:20px;font-size:18px;max-width:54ch}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:5px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff;border:1.5px solid var(--blue)}.btn.b{background:#fff;color:var(--blue)}.btn:hover{background:#083a5a;color:#fff}
+section{border-top:1px solid var(--line);padding-block:clamp(44px,6vw,76px)}
+h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.02em;line-height:1.2;margin-bottom:32px}h3{font-size:19px;line-height:1.35}
+.job,.edu{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 40px}.job+.job{margin-top:44px}.when,.org{color:var(--soft)}.when{font-weight:500;padding-top:1px}
+.job ul{padding-left:19px;margin-top:14px}.job li{margin-top:7px;max-width:68ch}.job li::marker{color:var(--blue)}.edu p+p{margin-top:10px;max-width:68ch}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px}.work img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top;border-radius:6px;margin-bottom:16px}.work p{color:var(--soft);margin-top:4px}.work a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px}.sk p{color:var(--soft);margin-top:4px}
+#contact{background:var(--blue);color:#fff;border:0}#contact h2{margin-bottom:12px}#contact a{color:#fff}#contact .btn{background:#fff;color:var(--blue);overflow-wrap:anywhere}#contact .btn:hover{background:#e3edf4}#contact .ln{display:inline-flex;align-items:center;min-height:50px;padding:0 10px;font-weight:600}
+@media(max-width:760px){header .name{display:none}nav{width:100%;justify-content:space-between;gap:10px}.top{grid-template-columns:minmax(0,1fr)}.top img{order:-1;aspect-ratio:1/1;object-position:50% 40%}.job,.edu{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.work,.sk{grid-template-columns:minmax(0,1fr)}.go .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<style>
-body{background:var(--k)}
-#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
-main>section{position:relative;z-index:1}.band{background:var(--w)}
-.scene{color:#fff;min-height:150svh}#top{min-height:135svh}
-.s{position:sticky;top:0;height:100svh;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 max(4vw,20px) clamp(28px,5vh,56px)}
-.nogl .scene{background:#080808 center/cover no-repeat}.nogl #top,.nogl #contact{background-image:linear-gradient(#0000 40%,#080808),url(images/site/camera.jpg)}.nogl #news{background-image:linear-gradient(#0000 30%,#080808),url(images/site/marathon.jpg)}.nogl #stage{background-image:linear-gradient(#0000 30%,#080808),url(images/site/concert.jpg)}
-nav{position:absolute;top:0;left:0;right:0;display:flex;gap:4px clamp(16px,2.4vw,32px);padding:12px max(4vw,20px)}
-nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:650}nav a:hover{text-decoration:underline;text-decoration-color:var(--r)}
-h1{font-size:clamp(50px,9vw,172px);line-height:.92;letter-spacing:-.045em;font-weight:850;margin-left:-.05em}
-.row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;margin-top:clamp(18px,3vh,32px)}
-.row p{font-size:clamp(18px,1.7vw,24px);line-height:1.38;max-width:34ch}
-.go{display:flex;flex-wrap:wrap;gap:12px;flex:none}.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;font:700 17px Archivo,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--r);color:#fff}.btn.b{background:#080808;box-shadow:inset 0 0 0 2px #fff}.btn:hover{background:#fff;color:#080808}
-@media(max-width:760px){.row{display:block}.go{margin-top:22px}}
-</style>
-<canvas id="gl" aria-hidden="true"></canvas>
+<header><div class="in"><a class="name" href="#top">Christian Jensen V</a><nav aria-label="Main"><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
 <main>
-<section class="scene" id="top"><div class="s">
-  <nav aria-label="Main"><a href="#news">News</a><a href="#resume">Resume</a><a href="#tool">Try it</a><a href="#work">Software</a></nav>
-  <h1>Christian Jensen V</h1>
-  <div class="row"><p>News cameraman and computer scientist on Kauaʻi. I shoot the story, then build what carries it.</p>
-  <div class="go"><a class="btn" href="#resume">Read the resume</a><a class="btn b" href="#contact">Get in touch</a></div></div>
-</div></section>
-
-<style>
-.scene h2{font-size:clamp(38px,6.6vw,112px);line-height:.96;letter-spacing:-.04em;max-width:13ch}
-.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,80px);align-items:end}
-.two .lead{margin:0}.clips{list-style:none;padding:0;margin-top:20px}.clips li{border-top:1.5px solid #fff;padding:12px 0}.clips a{font-weight:750;font-size:19px}.clips span{display:block;font-size:15px}
-@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="scene" id="news"><div class="s"><div class="two">
-  <h2>On call when Kauaʻi makes the news</h2>
-  <div><p class="lead">I’m a stringer for Hawaiʻi News Now. When something happens on the island, I can be sent to film it, from marathons to disasters.</p>
-  <ul class="clips"><li><a href="https://www.hawaiinewsnow.com/story/36282538/hundreds-hit-the-ground-running-for-9th-annual-kauai-marathon/">Kauaʻi Marathon</a><span>Photo credit, Hawaiʻi News Now, 2017</span></li><li><a href="https://www.staradvertiser.com/2014/08/09/breaking-news/firefighters-find-body-of-missing-hiker-swept-down-kauai-stream/">Kauaʻi firefighters at Hanakoa Stream</a><span>Photo credit, Honolulu Star-Advertiser, 2014</span></li></ul></div>
-</div></div></section>
-
-<section class="scene" id="stage"><div class="s"><div class="two">
-  <h2>Behind a camera since 7th grade</h2>
-  <p class="lead">It started with a school film program and football every weekend. Then came Hawaii Stream®, news shoots, runway shows and main camera at concerts, where you often get one chance at the shot.</p>
-</div></div></section>
-
-<style>
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(20px,3vw,40px);margin-top:clamp(36px,5vw,64px)}.facts div{border-top:10px solid var(--k);padding-top:14px}.facts div:first-child{border-color:var(--r)}.facts b{display:block;font-size:clamp(24px,2.7vw,38px);line-height:1.05;font-weight:850;font-stretch:118%;letter-spacing:-.03em}.facts span{display:block;margin-top:8px;color:var(--g)}
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:18px clamp(28px,5vw,80px);border-top:2px solid var(--k);padding:30px 0 40px}.job:first-of-type{margin-top:clamp(44px,6vw,80px)}
-.job h3{font-size:clamp(23px,2.3vw,31px);line-height:1.12;font-weight:800;font-stretch:116%}.job .w{color:var(--g);margin-top:8px}.job .at{position:sticky;top:24px;align-self:start}
-.job ul{list-style:none;padding:0;display:grid;gap:16px}.job li{max-width:64ch}.job li b{display:block;font-weight:750;font-size:18px}.job>div>p{max-width:64ch}.job>div>p+ul{margin-top:18px}
-.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px}
-@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.job{grid-template-columns:minmax(0,1fr)}.job .at{position:static}}@media(max-width:520px){.sk{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="resume"><div class="in">
-  <h2>Resume</h2>
-  <p class="lead">I film, edit, write, publish and build the websites and tools behind it, so one person can take a story from the scene to the public. I know what newsrooms need because I shoot for one.</p>
-  <div class="facts">
-    <div><b>On call</b><span>Stringer for Hawaiʻi News Now</span></div>
-    <div><b>10+ years</b><span>Filming news, live events and community stories</span></div>
-    <div><b>B.S. in CS</b><span>University of Hawaiʻi at Mānoa</span></div>
-    <div><b>Agency owner</b><span>Media, web and automation for local businesses</span></div>
-  </div>
-  <article class="job"><div class="at"><h3>News Stringer, Videographer and Photographer</h3><p class="w">Kauaʻi, 2012 to present</p></div><div><ul>
-    <li><b>Hawaiʻi News Now</b>Official on-call stringer, after years of filming coverage for the station with Hawaii Stream®.</li>
-    <li><b>Breaking news</b>Disasters, fatal incidents and other sensitive scenes, where accuracy, discretion and respect for families matter.</li>
-    <li><b>Community coverage</b>Marathons, concerts, runway shows, football and local events across Kauaʻi.</li>
-    <li><b>Hawaii Stream®</b>Camera, on-set support, editing and live events. Started as a media intern in middle school.</li>
-    <li><b>Published photography</b>Photo credits with Hawaiʻi News Now and the Honolulu Star-Advertiser.</li>
-  </ul></div></article>
-  <article class="job"><div class="at"><h3>Principal and CTO, Kīpuka Collective LLC</h3><p class="w">Kauaʻi, April 2025 to present</p></div><div><ul>
-    <li><b>Social media</b>Manage accounts for multiple businesses, from planning and filming to captions, posting and monthly reports.</li>
-    <li><b>Messaging</b>Match each client’s voice, audience and rules on what can and can’t be published.</li>
-    <li><b>Websites and apps</b>Design, build and maintain websites and custom web apps.</li>
-    <li><b>Automation</b>Use AI tools to cut manual work in reporting, content production and paperwork.</li>
-    <li><b>Campaigns</b>Launched a streaming TV ad service covering setup, budgets and ongoing management.</li>
-    <li><b>Client relations</b>Lead outreach, serve as main point of contact, and write proposals and service agreements.</li>
-  </ul></div></article>
-  <article class="job"><div class="at"><h3>B.S. in Computer Science</h3><p class="w">University of Hawaiʻi at Mānoa, 2018 to fall 2021</p></div><div><ul>
-    <li><b>Computer science</b>Data structures, algorithms, programming paradigms, low-level systems and assembly.</li>
-    <li><b>Software engineering</b>Application architecture, design patterns, coding standards, UI frameworks and ethics.</li>
-    <li><b>Team development</b>Version control, milestone and issue tracking, and a semester-long build for an industry client.</li>
-  </ul></div></article>
-  <article class="job"><div class="at"><h3>Skills</h3></div><div><ul class="sk">
-    <li><b>Media and news</b>Videography, photography, live streaming, B-roll, video editing, motion graphics</li>
-    <li><b>Public communication</b>Social media, content planning, captions and copy, client and community contact</li>
-    <li><b>Web</b>Website design and builds, webmaster updates, hosting, site audits</li>
-    <li><b>AI and automation</b>AI-assisted development, workflow automation, document and report generation</li>
-    <li><b>Technical foundation</b>JavaScript, React, Next.js, HTML and CSS, Python, Git, plus Java, C and C++ from degree work</li>
-    <li><b>Project management</b>Scoping, proposals, agreements, budgets, invoicing, vendor coordination</li>
-  </ul></div></article>
-</div></section>
-
-<style>
-.desk{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:clamp(32px,4vw,56px);align-items:start}
-.desk form{position:sticky;top:24px;display:grid;gap:14px}
-.desk label{display:grid;gap:5px;font-weight:700;font-size:15px}
-.desk input:not([type=radio]),.desk textarea{font:500 17px/1.4 Archivo,Arial,sans-serif;padding:11px 12px;border:2px solid #080808;background:#fff;color:#080808;width:100%;border-radius:0;resize:vertical}
-.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{font:650 15px Archivo,Arial,sans-serif;min-height:44px;padding:0 14px;border:2px solid #080808;background:#fff;color:#080808;cursor:pointer}.pick button:hover,.pick button[aria-pressed=true]{background:#080808;color:#fff}
-.pick .sw{width:44px;padding:0;background:var(--s)!important}.pick .sw[aria-pressed=true]{box-shadow:inset 0 0 0 3px #fff}
-.outs{--c:#e3211c;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:26px}.outs h3{font-size:17px;margin-bottom:10px}
-.post,.tv{container-type:inline-size;position:relative;overflow:hidden;background:#080808 url(images/site/marathon.jpg) 50% 22%/cover;color:#fff}
-.post{aspect-ratio:4/5}.tv{aspect-ratio:16/9;background-position:50% 40%}
-.post div{position:absolute;inset:auto 0 0;background:var(--c);padding:7cqw;transition:background .3s}.post b{display:block;font-size:calc(var(--z)*1cqw);line-height:1;font-weight:850;font-stretch:120%;letter-spacing:-.03em;overflow-wrap:anywhere}.post span{display:block;font-size:5.2cqw;line-height:1.25;font-weight:650;margin-top:4cqw}
-.tv div{position:absolute;left:5cqw;bottom:6cqw;max-width:88cqw}.tv b{display:block;background:var(--c);padding:1.6cqw 2.6cqw;font-size:calc(var(--y)*1cqw);line-height:1.1;font-weight:800;font-stretch:112%;transition:background .3s}.tv span{display:inline-block;background:#fff;color:#080808;padding:1.1cqw 2.6cqw;font-size:3.1cqw;font-weight:700}
-.sms{background:#e9e9eb;color:#080808;border-radius:20px 20px 20px 5px;padding:14px 18px;overflow-wrap:anywhere}.adv{border:2px solid #080808;padding:20px 22px;overflow-wrap:anywhere}.adv p+p{margin-top:8px}.note{font-size:14px;color:var(--g);margin-top:8px}.stk{display:grid;gap:26px;align-content:start}
-@media(max-width:980px){.desk{grid-template-columns:minmax(0,1fr)}.desk form{position:static}}@media(max-width:620px){.outs{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="tool"><div class="in">
-  <h2>One announcement, every format</h2>
-  <p class="lead">Type it once. The social post, TV graphic, text alert and media advisory write themselves. Go ahead, change the headline.</p>
-  <div class="desk">
-    <form id="ann" onsubmit="return false">
-      <div class="pick" id="pre" role="group" aria-label="Sample announcements"></div>
-      <label>Headline<input id="a-title" maxlength="60" autocomplete="off"></label>
-      <label>When<input id="a-when" maxlength="44" autocomplete="off"></label>
-      <label>Where<input id="a-where" maxlength="50" autocomplete="off"></label>
-      <label>Details<textarea id="a-info" rows="3" maxlength="140"></textarea></label>
-      <div class="pick" id="col" role="group" aria-label="Color"></div>
-      <p class="note">Sample announcements, not real notices.</p>
-    </form>
-    <div class="outs" id="outs">
-      <div><h3>Social post</h3><div class="post"><div><b data-f="title"></b><span data-f="place"></span></div></div></div>
-      <div class="stk">
-        <div><h3>TV graphic</h3><div class="tv"><div><b data-f="title"></b><span data-f="place"></span></div></div></div>
-        <div><h3>Text alert</h3><p class="sms" data-f="sms"></p><p class="note" data-f="count"></p></div>
-        <div><h3>Media advisory</h3><div class="adv"><p><b>What:</b> <span data-f="title"></span></p><p><b>When:</b> <span data-f="when"></span></p><p><b>Where:</b> <span data-f="where"></span></p><p><b>Details:</b> <span data-f="info"></span></p></div></div>
-      </div>
+  <div class="in top" id="top">
+    <div>
+      <h1>Christian Jensen V</h1>
+      <p class="role">Media, communications and technology</p>
+      <p class="sum">Media professional and computer scientist on Kauaʻi. I film, edit, write and publish, and I build the websites and tools behind the work. On call as a stringer for Hawaiʻi News Now, with more than ten years of experience covering news, live events and community stories.</p>
+      <div class="go"><a class="btn" href="Christian_Jensen_V_Resume.pdf">Download resume</a><a class="btn b" href="#contact">Contact me</a></div>
     </div>
+    <img src="images/site/portrait.jpg" alt="Christian Jensen operating a broadcast camera">
   </div>
-</div></section>
-
-<style>
-#work{background:var(--r);color:#fff}#work a:hover{text-decoration-color:#080808}
-.pj{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(30px,4vw,56px) clamp(24px,3vw,44px);margin-top:clamp(32px,4vw,56px)}.pj>div{grid-column:span 2;border-top:4px solid #fff;padding-top:16px}.pj>.big{grid-column:span 3;border:0;padding:0}
-.pj img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;margin-bottom:18px}.pj p{margin-top:8px;max-width:56ch}
-@media(max-width:860px){.pj>div,.pj>.big{grid-column:1/-1}}
-</style>
-<section class="band" id="work"><div class="in">
-  <h2>Software projects</h2>
-  <div class="pj">
-    <div class="big"><img src="images/site/emissions.jpg" alt="Landing page of the emissions tracker web app"><h3>Vehicle emissions tracker</h3><p>Built with a student team for Hawaiian Electric Industries. Drivers log their vehicles, see their emissions and compare gas with electric.</p></div>
-    <div class="big"><img src="images/site/studyuhp.jpg" alt="Landing page of the Study UHp web app"><h3>Study UHp</h3><p>A UH Mānoa team project that helps students find tutoring sessions and teach each other. I built the landing page. <a href="https://study-uhp.github.io/">See the project</a></p></div>
-    <div><h3>Multi-agent AI system</h3><p>Hands research, content, code and operations tasks to specialist AI agents, and runs from a phone through a Telegram bot.</p></div>
-    <div><h3>Grant drafting tool</h3><p>A working prototype that asks staff for the key details, then drafts the narrative for them to review.</p></div>
-    <div><h3>Field inspection app</h3><p>Turns a 43-field Hawaiʻi inspection form into a finished PDF on a tablet.</p></div>
-  </div>
-</div></section>
-
-<style>
-#contact{min-height:100svh}.mail{display:inline-block;font-size:clamp(20px,3vw,42px);font-weight:750;margin-top:20px;overflow-wrap:anywhere;text-decoration-color:var(--r)}.links{display:flex;gap:26px;margin-top:10px}.links a{min-height:44px;display:flex;align-items:center;font-weight:650}
-</style>
-<section class="scene" id="contact"><div class="s">
-  <h2>Need it filmed, built or fixed?</h2>
-  <div><a class="mail" href="mailto:aloha@kipukacollective.com">aloha@kipukacollective.com</a></div>
-  <div class="links"><a href="https://www.linkedin.com/in/christianjensenv">LinkedIn</a><a href="https://kipukacollective.com">Kīpuka Collective</a></div>
-</div></section>
+  <section id="experience"><div class="in"><h2>Experience</h2>
+    <article class="job">
+      <p class="when">2012 to present</p>
+      <div><h3>News Stringer, Videographer and Photographer</h3><p class="org">Hawaiʻi News Now, Hawaii Stream® and freelance, Kauaʻi</p><ul><li>Official on-call stringer for Hawaiʻi News Now, after years of filming coverage for the station with Hawaii Stream®</li><li>Film breaking news, disasters and other sensitive scenes with accuracy, discretion and respect for families</li><li>Cover marathons, concerts, sports and community events across the island</li><li>Operate camera, support crews on set, live stream and edit for Hawaii Stream®, where I began as a media intern in middle school</li><li>Photo credits with Hawaiʻi News Now and the Honolulu Star-Advertiser</li></ul></div>
+    </article>
+    <article class="job">
+      <p class="when">2025 to present</p>
+      <div><h3>Principal and CTO</h3><p class="org">Kīpuka Collective LLC, Kauaʻi</p><ul><li>Manage social media for multiple businesses, from planning and filming to captions, posting and monthly reports</li><li>Match each client’s voice, audience and rules on what can and can’t be published</li><li>Design, build and maintain websites and custom web apps</li><li>Use AI tools and automation to cut manual work in reporting, content and paperwork</li><li>Launched a streaming TV advertising service covering setup, budgets and ongoing management</li><li>Lead client outreach and write proposals and service agreements</li></ul></div>
+    </article>
+  </div></section>
+  <section id="work"><div class="in"><h2>Selected work</h2><div class="work">
+      <div><img src="images/site/marathon.jpg" alt="Runners on a tree-lined road below green mountains" loading="lazy"><h3>Kauaʻi Marathon</h3><p>Photo credit, Hawaiʻi News Now, 2017</p><a href="https://www.hawaiinewsnow.com/story/36282538/hundreds-hit-the-ground-running-for-9th-annual-kauai-marathon/">Read the story</a></div>
+      <div><img src="images/site/concert.jpg" alt="A broadcast camera filming a night concert" loading="lazy"><h3>Live events</h3><p>Main camera at concerts, shows and community events</p></div>
+      <div><img src="images/site/emissions.jpg" alt="Landing page of the emissions tracker" loading="lazy"><h3>Vehicle emissions tracker</h3><p>Web app built with a student team for Hawaiian Electric Industries</p></div>
+      <div><img src="images/site/studyuhp.jpg" alt="Landing page of the Study UHp web app" loading="lazy"><h3>Study UHp</h3><p>Tutoring web app for UH Mānoa students. I built the landing page</p><a href="https://study-uhp.github.io/">View the project</a></div>
+  </div></div></section>
+  <section id="skills"><div class="in"><h2>Skills</h2><div class="sk"><div><h3>Media</h3><p>Videography, photography, live streaming, news B-roll, video editing, motion graphics</p></div><div><h3>Communications</h3><p>Social media management, content planning, captions and copy, client and community relations</p></div><div><h3>Web and technology</h3><p>Website design and maintenance, web apps, AI-assisted development, workflow automation</p></div><div><h3>Programming</h3><p>JavaScript, React, Next.js, HTML and CSS, Python, Git. Java, C and C++ from degree work</p></div><div><h3>Project management</h3><p>Scoping, proposals, agreements, budgets, invoicing, vendor coordination</p></div></div></div></section>
+  <section id="education"><div class="in"><h2>Education</h2><div class="edu"><p class="when">2018 to 2021</p><div><h3>Bachelor of Science, Computer Science</h3><p class="org">University of Hawaiʻi at Mānoa</p><p>Coursework in data structures, algorithms, software engineering, application architecture and low-level systems, plus a semester-long team build for an industry client.</p></div></div></div></section>
+  <section id="contact"><div class="in"><h2>Contact</h2><p>Based on Kauaʻi, Hawaiʻi.</p><div class="go"><a class="btn" href="mailto:aloha@kipukacollective.com">aloha@kipukacollective.com</a><a class="ln" href="https://www.linkedin.com/in/christianjensenv">LinkedIn</a></div></div></section>
 </main>
-
-<script>
-{
-// One announcement, every format
-const $ = id => document.getElementById(id), outs = $('outs');
-const samples = [
-  ['Volunteer day', 'Join the beach cleanup', 'Saturday, 8 to 11 a.m.', 'Kapaʻa Beach Park', 'Gloves and bags provided. Bring water and sun protection. Families welcome.'],
-  ['Road work', 'Expect delays on Rice Street', 'Monday to Friday, 8:30 a.m. to 3 p.m.', 'Rice Street, Līhuʻe', 'One lane stays open. Please allow extra time and watch for crews.'],
-  ['Town hall', 'Come talk story with us', 'Thursday, 6 p.m.', 'Hanapēpē Neighborhood Center', 'Bring your questions. Light refreshments served. Doors open at 5:30.']
-];
-const colors = [['Red', '#e3211c'], ['Ocean', '#0a4fb0'], ['Mountain', '#0d6b3f'], ['Black', '#080808']];
-const keys = ['title', 'when', 'where', 'info'];
-function writeAll() {
-  const v = Object.fromEntries(keys.map(k => [k, $('a-' + k).value.trim()]));
-  v.place = [v.when, v.where].filter(Boolean).join(' \u00b7 ');
-  v.sms = [v.title, v.when, v.where, v.info].filter(Boolean).join('. ').replace(/([.?!])\./g, '$1');
-  v.count = v.sms.length + ' characters, ' + (v.sms.length > 160 ? 'sends as more than one text' : 'fits in one text');
-  outs.querySelectorAll('[data-f]').forEach(e => { e.textContent = v[e.dataset.f]; });
-  const n = Math.sqrt(Math.max(8, v.title.length));
-  outs.style.setProperty('--z', Math.min(16, 60 / n));
-  outs.style.setProperty('--y', Math.min(7.4, 34 / n));
-}
-const press = (box, i) => [...box.children].forEach((b, j) => b.setAttribute('aria-pressed', i === j));
-function load(i) { keys.forEach((k, j) => { $('a-' + k).value = samples[i][j + 1]; }); press($('pre'), i); writeAll(); }
-$('pre').innerHTML = samples.map(s => `<button type="button">${s[0]}</button>`).join('');
-$('col').innerHTML = colors.map(c => `<button type="button" class="sw" style="--s:${c[1]}" aria-label="${c[0]}"></button>`).join('');
-[...$('pre').children].forEach((b, i) => { b.onclick = () => load(i); });
-[...$('col').children].forEach((b, i) => { b.onclick = () => { outs.style.setProperty('--c', colors[i][1]); press($('col'), i); }; });
-$('ann').addEventListener('input', writeAll);
-load(0); press($('col'), 0);
-}
-</script>
-<script src="images/site/tex.js"></script>
-<script src="lens.js"></script>
 </body>
 </html>
