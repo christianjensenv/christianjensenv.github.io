@@ -1,4 +1,5 @@
 ---
+published: false
 layout: essay
 type: essay
 title: How Should Software Engineers Approach Difficult Ethical Obligations

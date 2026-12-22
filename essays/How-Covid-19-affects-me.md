@@ -1,4 +1,5 @@
 ---
+published: false
 layout: essay
 type: essay
 title: How COVID-19 affects me

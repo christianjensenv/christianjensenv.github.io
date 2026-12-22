@@ -1,4 +1,5 @@
 ---
+published: false
 layout: project
 type: project
 image: images/studyup_logo_square.png

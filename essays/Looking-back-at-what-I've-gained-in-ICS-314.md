@@ -1,4 +1,5 @@
 ---
+published: false
 layout: essay
 type: essay
 title: Looking Back at What I've Learned in ICS 314
